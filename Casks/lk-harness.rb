@@ -1,12 +1,12 @@
 cask "lk-harness" do
-  version "1.9.4"
+  version "1.9.5"
 
   on_intel do
-    sha256 "bbd28284a920840d7c95f4af80bcfb2143c0e2f5c5fe168fca687f2b497a2e6f"
+    sha256 "310f5c55ee7bc097afbdf697f3d41a4fb5d89f82bfb42b9d0ba3e50868de695e"
     url "https://github.com/lk-eternal/lk-harness/releases/download/v#{version}/LK.Harness-#{version}.dmg"
   end
   on_arm do
-    sha256 "b12f15638b17ac32e59c2706c644f34e056bf557185ae195fc169b5ebdc6197c"
+    sha256 "a15b99f3865f30439f2a6ced3fddcf811568128f0a7d38b25009c4f1741dc979"
     url "https://github.com/lk-eternal/lk-harness/releases/download/v#{version}/LK.Harness-#{version}-arm64.dmg"
   end
 
